@@ -1,0 +1,8 @@
+{
+  "name": "Shopify App Client",
+  "description": "A premium full-stack e-commerce store-opening system console featuring interactive product inventory management, order processing channels, analytics dashboards, and integrated AI copywriting and product artwork generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
